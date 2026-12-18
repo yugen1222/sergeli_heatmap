@@ -46,7 +46,7 @@ exports.sendFloorAlert=onValueWritten(
         title:`🚨 Горит ${floorId} этаж`,
         body:`Не хватает +${missing} сотрудника. Гостей: ${after.guests}, сотрудников: ${after.staff}.`
       },
-      data:{url:"https://sergeli-heatmap.onrender.com/"}
+      data:{url:"https://heatmap.168-144-248-202.sslip.io/"}
     });
 
     const removals={};
